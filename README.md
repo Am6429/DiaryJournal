@@ -1,0 +1,2 @@
+# DiaryJournal
+通过VibeCoding快速产出的一个应用程序。用户在typora里写日志，可以自动上传到GitHub本地远程仓库。详情见文档。
