@@ -1,0 +1,33 @@
+﻿DiaryJournal 个人日记与学习日志 —— 安装说明
+==============================================
+
+一、安装
+1. 把压缩包解压到任意你可以写入的文件夹（例如 D:\Apps\DiaryJournal）。
+   注意：请保留整个文件夹的内容，DiaryJournal.exe 和 _internal 文件夹必须在一起。
+2. 双击 DiaryJournal.exe 即可运行，不需要安装 Python。
+3. 首次运行若 Windows 提示「已保护你的电脑」，请点「更多信息」→「仍要运行」。
+
+二、数据保存在哪里
+  日记与学习日志：  文档\MyJournal
+  - diary\     每天一篇日记（Markdown 文件，可用 Typora 打开）
+  - study\     每天一篇学习日志
+  - study\attachments\   学习日志附带的上传产物（每个文件不超过 50MB）
+  - templates\ 日记/学习日志的模板，可以自己改
+  - .backup\   自动保留的最近 5 份本地备份
+  备份方法：直接复制「文档\MyJournal」整个文件夹即可。
+
+三、同步到 GitHub（可选）
+1. 需要先安装 Git for Windows：https://git-scm.com/download/win
+2. 在 GitHub 创建一个 fine-grained Personal Access Token，
+   给它你自己私人仓库的「Contents：Read and write」权限。
+3. 在程序里点「设置」，填入仓库地址（形如 https://github.com/你的用户名/仓库名.git）
+   和令牌，点「保存令牌」，再点「测试连接」。令牌只保存在 Windows 凭据管理器，不会写进任何文件。
+4. 写完日记点「提交到 GitHub」。没网时会自动排进「待同步」，联网后再点一次或下次启动会自动补传。
+
+四、升级
+把新版本的文件覆盖到同一个文件夹即可，文档\MyJournal 里的数据不会受影响。
+
+五、常见问题
+- 状态栏提示「未检测到 Git」：请安装 Git for Windows，然后重新打开程序。
+- 提示「已阻断提交：疑似敏感信息」：正文里疑似包含令牌/密钥，按提示的行号删掉后再提交。
+- 提示「文件过大」：单个文件超过 50MB，不会上传。
